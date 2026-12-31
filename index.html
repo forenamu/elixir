@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>엘릭서</title>
+    <meta name="theme-color" content="#f2f4f6" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./web.css" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <meta name="description" content="내 돈을 한 화면에 모으는 가계부" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="엘릭서" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <nav class="nav" id="nav" aria-label="메뉴">
+        <div class="nav-brand" aria-hidden="true"><img src="./icon.svg" alt="" width="34" height="34" /><span>엘릭서</span></div>
+        <div class="nav-items" id="nav-items"></div>
+      </nav>
+
+      <div class="main">
+        <header class="topbar" id="topbar">
+          <div class="topbar-title">
+            <p class="topbar-eyebrow" id="topbar-eyebrow"></p>
+            <h1 id="topbar-title">홈</h1>
+          </div>
+          <div class="topbar-actions" id="topbar-actions"></div>
+        </header>
+
+        <main class="view" id="view" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div id="sheets"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <noscript><p class="startup-error">이 가계부는 JavaScript가 필요해요.</p></noscript>
+
+    <script src="./web.js"></script>
+    <script src="./native.js"></script>
+    <script src="./model.js"></script>
+    <script src="./catalog.js"></script>
+    <script src="./mascot.js"></script>
+    <script src="./ledger-sync.js"></script>
+    <script src="./brokerage.js"></script>
+    <script src="./advisor.js"></script>
+    <script src="./boot.js"></script>
+  </body>
+</html>
